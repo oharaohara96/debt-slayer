@@ -1,20 +1,10 @@
-function calcular() {
-  // 1. Pegar os valores dos campos
-  let totalDívida = document.getElementById('total').value;
-  let valorPago = document.getElementById('parcela').value;
+function calcular () {
 
-  // 2. A Lógica (O "Se" e o "Então")
-  if (totalDívida === "" || valorPago === "") {
-    alert("Por favor, preencha os valores!");
-    return;
-  }
+  let valortotal = Number (document.getElementById('valortotal').value);
 
-  let saldoDevedor = totalDívida - valorPago;
-  let porcentagem = (valorPago / totalDívida) * 100;
+  let valordaparcela = Number (document.getElementById('valordaparcela').value);
 
-  // 3. Mostrar o resultado na tela
-  let mensagem = `Você pagou ${porcentagem.toFixed(2)}% da dívida.
-                  Faltam apenas R$ ${saldoDevedor} para completar essa missão!`;
+  let resultadoMeses = valortotal / valordaparcela ;
 
-  document.getElementById('resultado').innerText = mensagem;
+  document.getElementById('resultado').innerHTML = `Você quitará sua dívida em ${resultadoMeses} meses!`;
 }

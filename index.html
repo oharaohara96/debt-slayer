@@ -1,18 +1,22 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-  <head>
+<head>
     <meta charset="UTF-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <meta content="ie=edge" http-equiv="X-UA-Compatible" />
-    <title>Calculadora de quitaçao</title>
-    <link href=".\pages\index.css" rel="stylesheet" />
-  </head>
-  <h1>calc de quit</h1>
-  <input type="number" id="valortotal">
-  <input type="number" id="valordaparcela">
-  <button>calcular</button>
-  <div id="resultado"></div>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora de Quitação</title>
+      <link rel="stylesheet" href="./css/index.css">
+</head>
 
-<script src="scripts\index.js"></script>
+<body>
+    <h1>Calc de Quit</h1>
+
+    <input type="number" id="valortotal" placeholder="Total da Dívida">
+    <input type="number" id="valordaparcela" placeholder="Valor da Parcela">
+
+    <button onclick="calcular()">Calcular</button>
+
+    <div id="resultado"></div>
+
+    <script src="scripts/index.js"></script>
 </body>
 </html>
