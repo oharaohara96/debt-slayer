@@ -1,6 +1,6 @@
 body {
-    background-color: #aeafaf !important; /* Um cinza escuro */
-    color: #00ff00; /* Letras verdes */
+    background-color: #aeafaf !important;
+    color: #00ff00;
     height: 50vh;
     display: flex;
     justify-content: center;
@@ -8,8 +8,8 @@ body {
 .calculator-card {
   background-color: #ffffff;
   padding: 40px;
-  border-radius: 12px; /* Cantos arredondados suaves */
-  box-shadow: 0 10px 25px rgba(0,0,0,0.05); /* Sombra sutil e profissional */
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
   width: 350px;
   text-align: center;
 }
@@ -23,23 +23,22 @@ input {
   width: 100%;
   padding: 12px 15px;
   margin-bottom: 15px;
-  border: 1px solid #dfe6e9; /* Borda clara */
+  border: 1px solid #dfe6e9;
   border-radius: 6px;
   font-size: 16px;
   color: #2d3436;
-  transition: border-color 0.3s; /* Transição suave */
+  transition: border-color 0.3s;
 }
 
-/* Efeito ao clicar/focar no input */
 input:focus {
   outline: none;
-  border-color: #0984e3; /* Borda azul no foco */
+  border-color: #0984e3;
 }
 
 button {
   width: 100%;
   padding: 12px;
-  background-color: #0984e3; /* Azul profissional */
+  background-color: #0984e3;
   color: #ffffff;
   border: none;
   border-radius: 6px;
@@ -49,9 +48,8 @@ button {
   transition: background-color 0.3s;
 }
 
-/* Efeito ao passar o mouse no botão */
 button:hover {
-  background-color: #076bba; /* Azul ligeiramente mais escuro */
+  background-color: #076bba;
 }
 
 #resultado {
@@ -59,4 +57,14 @@ button:hover {
   font-size: 18px;
   color: #2d3436;
   font-weight: 500;
+}
+
+#resultado.mensagem-erro {
+  color: #d63031 !important;
+  font-weight: bold;
+}
+
+#resultado.mensagem-sucesso {
+  color: #27ae60 !important;
+  font-weight: bold;
 }
