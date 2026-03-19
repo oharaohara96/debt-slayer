@@ -1,4 +1,62 @@
 body {
-    background-color: #1a1a1a !important; /* Um cinza escuro */
+    background-color: #aeafaf !important; /* Um cinza escuro */
     color: #00ff00; /* Letras verdes */
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+}
+.calculator-card {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 12px; /* Cantos arredondados suaves */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05); /* Sombra sutil e profissional */
+  width: 350px;
+  text-align: center;
+}
+
+h1 {
+  color: #2d3436;
+  margin-bottom: 25px;
+  font-size: 24px;
+}
+input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #dfe6e9; /* Borda clara */
+  border-radius: 6px;
+  font-size: 16px;
+  color: #2d3436;
+  transition: border-color 0.3s; /* Transição suave */
+}
+
+/* Efeito ao clicar/focar no input */
+input:focus {
+  outline: none;
+  border-color: #0984e3; /* Borda azul no foco */
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #0984e3; /* Azul profissional */
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Efeito ao passar o mouse no botão */
+button:hover {
+  background-color: #076bba; /* Azul ligeiramente mais escuro */
+}
+
+#resultado {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #2d3436;
+  font-weight: 500;
 }
